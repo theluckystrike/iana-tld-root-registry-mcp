@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/iana-tld-root-registry-mcp",
+  "title": "IANA TLD Root Registry & RDAP MCP",
+  "description": "Live IANA Root Zone TLD validation, RDAP lookups, pattern search, IDN checks, and stats.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/iana-tld-root-registry-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/iana-tld-root-registry-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://iana-tld-root-registry-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
